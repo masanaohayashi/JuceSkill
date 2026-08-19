@@ -1,0 +1,4 @@
+interface:
+  display_name: "JUCE Expert"
+  short_description: "Build and debug robust JUCE apps and audio plug-ins"
+  default_prompt: "Use $juce to diagnose and implement this JUCE audio plug-in change safely."
